@@ -1,0 +1,6 @@
+2026/05/24-15:45:10.734 21ec Reusing MANIFEST C:\Users\admin\Desktop\吉他\server\.browser-profile\Default\Local Storage\leveldb/MANIFEST-000001
+2026/05/24-15:45:10.739 21ec Recovering log #7
+2026/05/24-15:45:10.742 21ec Reusing old log C:\Users\admin\Desktop\吉他\server\.browser-profile\Default\Local Storage\leveldb/000007.log 
+2026/05/24-15:45:19.900 6f04 Level-0 table #11: started
+2026/05/24-15:45:19.905 6f04 Level-0 table #11: 37622 bytes OK
+2026/05/24-15:45:19.910 6f04 Delete type=0 #7
